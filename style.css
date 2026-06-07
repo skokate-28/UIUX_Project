@@ -788,6 +788,26 @@ img {
     background: rgba(255, 255, 255, 0.1);
 }
 
+.project-case-study-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: var(--accent-gradient);
+    color: white;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    transition: all var(--transition-normal);
+    box-shadow: 0 4px 16px rgba(0, 240, 255, 0.25);
+    letter-spacing: 0.5px;
+}
+
+.project-case-study-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 240, 255, 0.4);
+}
+
 /* ==========================================================================
    Interests Section
    ========================================================================== */
