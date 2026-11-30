@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checked Out — One library app | UI/UX Case Study</title>
+    <meta name="description" content="A UI/UX case study for Checked Out, a unified SPIT library app for books, seats, e-resources, borrowing, and staff.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="checked-out.css">
+</head>
+<body class="checked-out-page">
+    <div class="co-grain" aria-hidden="true"></div>
+    <main class="co-main">
+        <a class="co-back" href="index.html#projects" aria-label="Back to projects"><span aria-hidden="true">←</span></a>
+
+        <header class="co-hero">
+            <div class="co-kicker"><span>UI/UX case study</span><i></i><span>Group project</span></div>
+            <h1>Checked Out<br><span>One library app</span></h1>
+            <p class="co-lede">A unified SPIT library app: book search with trustworthy availability, live seats, off-campus e-resources and a staff side.</p>
+            <div class="co-tags" aria-label="Project skills">
+                <span>Figma</span><span>User research</span><span>Design systems</span><span>Prototyping</span>
+            </div>
+        </header>
+
+        <section class="co-section" id="overview">
+            <div class="co-section-title"><span>01</span><h2>Overview and role</h2></div>
+            <div class="co-two-col">
+                <p class="co-large-copy">Checked Out brings the library catalogue, seat availability, e-resource access, borrowing and news into one app for students, with a console for staff. It was a group project; this page follows the process from research to hi-fi screens.</p>
+                <article class="co-note">
+                    <span class="co-label">My role</span>
+                    <p>Group 5 has five members, and all five contributed equally across the research, the design and the front end.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>02</span><h2>The problem</h2></div>
+            <blockquote class="co-statement">How might we give SPIT students one trustworthy, live view of seats, books, e-resources and rules, delivered where they already look, so that a library trip is planned rather than gambled, and staff are free for the questions that need a person?</blockquote>
+            <p class="co-footnote">Evidence tags: O observation, I interview, S survey, M synthesis in the group's first-phase report, P probe. Everything tagged P is predicted and supports only; epics and stories stand on O, I and S.</p>
+            <div class="co-stat-grid">
+                <article><strong>2.10<span>/5</span></strong><p>OPAC ease-of-use rating</p></article>
+                <article><strong>66.7<span>%</span></strong><p>asked for live seat availability</p></article>
+                <article><strong>20–30<span> min</span></strong><p>lost checking occupancy</p></article>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>03</span><h2>Primary research</h2></div>
+            <div class="co-card-grid">
+                <article class="co-card"><span class="co-label">Book discovery (OPAC)</span><p>The catalogue is dated. Students search by title, but multiple editions appear with no clear indicator of which is recommended for their course. Availability is not always up to date, so a book listed as “Available” may already be issued.</p></article>
+                <article class="co-card"><span class="co-label">Borrowing and returns</span><p>Unclear borrowing rules and fine information leave students uncertain about renewal, due dates and what to do when a loan is overdue.</p></article>
+                <article class="co-card"><span class="co-label">Seats and study space</span><p>Students cannot check occupancy remotely. They travel “blind” during exams and may spend 20–30 minutes looking for a place to study.</p></article>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>04</span><h2>Secondary research</h2></div>
+            <div class="co-card-grid">
+                <article class="co-card"><span class="co-label">Koha OPAC</span><p>Shows an availability line under each title for the items attached to its catalogue record.</p><p class="co-takeaway">Takeaway: show why an item has a status; never show “Available” without a state the system actually knows.</p></article>
+                <article class="co-card"><span class="co-label">VuFind</span><p>A unified search interface can bring catalogue records, repository content and open-access material together.</p></article>
+                <article class="co-card"><span class="co-label">Design direction</span><p>Keep source and freshness visible, so students can decide whether to trust a result before making the trip.</p></article>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>05</span><h2>Probe</h2></div>
+            <div class="co-two-col">
+                <p class="co-large-copy">Six participants: five students with different library habits and one counter staff member with eight years of experience. The probe was an “old-library-book kit”: six chapters plus a staff day-sheet, filled in pen, anonymously, in about twenty minutes.</p>
+                <div class="co-note"><span class="co-label">A deliberately tactile exercise</span><p>Participants mapped the seat hunt, traced an off-campus paper search and worked through the small decisions that shape a library visit.</p></div>
+            </div>
+            <div class="co-image-grid co-image-grid-3">
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/kit/kit-1.jpg" alt="Cover: the borrower's card" loading="lazy"><figcaption>The borrower's card</figcaption></figure>
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/kit/kit-2.jpg" alt="How to read this book" loading="lazy"><figcaption>How to read this book</figcaption></figure>
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/kit/kit-3.jpg" alt="Chapter I: The Seat Hunt" loading="lazy"><figcaption>Chapter I: The Seat Hunt</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>06</span><h2>Synthesis</h2></div>
+            <div class="co-card-grid co-card-grid-2">
+                <article class="co-card"><span class="co-label">Seats and space</span><p>Survey ease: 2.14/5. Live seats were requested by 66.7%. Students described travelling blind during exams, unmarked zones and informal group-room bookings.</p></article>
+                <article class="co-card"><span class="co-label">Finding books</span><p>OPAC ease: 2.10/5. More than 70% rated it 1–2. Students walked to shelves to verify availability, and only one of four book hunters found the book they wanted.</p></article>
+                <article class="co-card"><span class="co-label">E-resources</span><p>Students need clearer routes to papers and journals away from campus, without guessing which portal or access method to use.</p></article>
+                <article class="co-card"><span class="co-label">Staff communication</span><p>Notices and reports should be easier to publish, find and resolve, while keeping staff available for questions that need a person.</p></article>
+            </div>
+            <div class="co-image-grid co-image-grid-3 co-survey">
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/survey/survey-1.png" alt="Year of study survey results" loading="lazy"><figcaption>Year of study</figcaption></figure>
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/survey/survey-2.png" alt="How often students visit the library survey results" loading="lazy"><figcaption>Library visits</figcaption></figure>
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/survey/survey-3.png" alt="How students use the library survey results" loading="lazy"><figcaption>How students use the library</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>07</span><h2>Personas and journeys</h2></div>
+            <div class="co-persona">
+                <div><span class="co-label">Composite persona · exam-season student</span><h3>Rohan Iyer</h3><p class="co-quote">“I can never find a free seat during exams.”</p></div>
+                <div><span class="co-label">Needs</span><ul><li>Find an available seat quickly</li><li>Access relevant reference material</li><li>Study without distractions</li></ul></div>
+                <div><span class="co-label">Pain points</span><ul><li>No idea when seats will be free</li><li>Reference books are hard to locate</li><li>Time is wasted walking between floors</li></ul></div>
+            </div>
+            <p class="co-footnote">Composite persona from the first-phase report; it represents a research pattern rather than a single participant.</p>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>08</span><h2>Epics and stories</h2></div>
+            <article class="co-story">
+                <span class="co-label">E1 · Unified search and trustworthy availability</span>
+                <p>Students do not trust the catalogue and re-check shelves; search is the first task every student does.</p>
+                <blockquote>“As Rohan, I want one search box for books and e-resources, so that I do not have to know which system holds what I need.”</blockquote>
+                <blockquote>“As Rohan, I want each book to show its availability, edition and rack, so that I can decide whether to make the trip.”</blockquote>
+            </article>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>09</span><h2>Flows</h2></div>
+            <div class="co-image-grid co-flow-grid">
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/flows/FL1.jpg" alt="FL1 Find a book and trust it is there" loading="lazy"><figcaption><strong>FL1</strong> Find a book and trust it is there</figcaption></figure>
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/flows/FL2.jpg" alt="FL2 Decide where to sit before leaving" loading="lazy"><figcaption><strong>FL2</strong> Decide where to sit before leaving</figcaption></figure>
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/flows/FL3.jpg" alt="FL3 Book a group room" loading="lazy"><figcaption><strong>FL3</strong> Book a group room</figcaption></figure>
+            </div>
+            <div class="co-card-grid co-card-grid-3 co-flow-notes">
+                <article class="co-card"><span class="co-label">Find a book</span><p>Search → book details → availability and shelf location → locate. If the book is missing, report it directly to staff.</p></article>
+                <article class="co-card"><span class="co-label">Find a seat</span><p>Check live seat count and its age → filter by zone → decide where to go before leaving.</p></article>
+                <article class="co-card"><span class="co-label">Reserve a room</span><p>Choose a group room → review the slot → confirm the booking and keep the details close at hand.</p></article>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>10</span><h2>Wireframes</h2></div>
+            <div class="co-image-grid co-screen-grid">
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/figma/WF-S01.jpg" alt="S01 Sign in low-fidelity wireframe" loading="lazy"><figcaption>S01 · Sign in</figcaption></figure>
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/figma/WF-S02.jpg" alt="S02 Today low-fidelity wireframe" loading="lazy"><figcaption>S02 · Today</figcaption></figure>
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/figma/WF-S03.jpg" alt="S03 Search low-fidelity wireframe" loading="lazy"><figcaption>S03 · Search</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>11</span><h2>Hi-fi screens</h2></div>
+            <p class="co-section-intro">A task-first student experience, from the daily overview to catalogue search and clear item details.</p>
+            <div class="co-image-grid co-screen-grid co-hi-fi">
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/figma/S01.jpg" alt="S01 Sign in with demo data" loading="lazy"><figcaption>S01 · Sign in</figcaption></figure>
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/figma/S02.jpg" alt="S02 Today with demo data" loading="lazy"><figcaption>S02 · Today</figcaption></figure>
+                <figure><img src="https://yateen00.github.io/portfoliouiux/checked-out-case/figma/S03-noresults.jpg" alt="S03 Search with no results" loading="lazy"><figcaption>S03 · Search, no results</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>12</span><h2>UI kit and tokens</h2></div>
+            <p class="co-section-intro">A shared component and token system keeps the experience consistent across student and staff screens.</p>
+            <div class="co-resource-links">
+                <a href="https://www.figma.com/design/Cgqff6mYRR9plRzmQNstai?node-id=4010-299" target="_blank" rel="noreferrer">UI kit (Figma file) <span aria-hidden="true">↗</span></a>
+                <a href="https://yateen00.github.io/checked-out/design/tokens.json" target="_blank" rel="noreferrer">Design tokens (JSON) <span aria-hidden="true">↗</span></a>
+                <a href="https://yateen00.github.io/checked-out/design/tokens.css" target="_blank" rel="noreferrer">Design tokens (CSS) <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>13</span><h2>Figma</h2></div>
+            <p class="co-section-intro">Explore the complete design file and its components.</p>
+            <a class="co-action" href="https://www.figma.com/design/Cgqff6mYRR9plRzmQNstai?node-id=4010-299" target="_blank" rel="noreferrer">Open in Figma <span aria-hidden="true">↗</span></a>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>14</span><h2>Prototype and live product</h2></div>
+            <div class="co-resource-links">
+                <a href="https://www.figma.com/proto/Cgqff6mYRR9plRzmQNstai?node-id=4010-299&amp;starting-point-node-id=4010-299" target="_blank" rel="noreferrer">Figma prototype <span aria-hidden="true">↗</span></a>
+                <a href="https://yateen00.github.io/checked-out/" target="_blank" rel="noreferrer">Live product <span aria-hidden="true">↗</span></a>
+                <a href="https://yateen00.github.io/checked-out/#/kit" target="_blank" rel="noreferrer">Live UI kit page <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>15</span><h2>Group PDF</h2></div>
+            <p class="co-section-intro">Read the group's final project document.</p>
+            <a class="co-action" href="https://yateen00.github.io/checked-out/docs/Checked-Out-ESE-Final.pdf" target="_blank" rel="noreferrer">ESE-Final group document <span aria-hidden="true">↗</span></a>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>16</span><h2>Reflection</h2></div>
+            <p class="co-large-copy">The most repeated pain in our research was not missing information but information students could not trust, so every status in the app carries how fresh it is. Students do not think in catalogues, seat tools and portals, so the navigation follows their tasks instead. Epics and stories stand on observation, interviews and the survey; the probe is extra support, and every predicted figure is labelled.</p>
+            <p class="co-footnote">The limits are plain: demo data, simulated seats, and a small survey. The project makes these constraints visible rather than presenting assumptions as live facts.</p>
+        </section>
+
+        <section class="co-section">
+            <div class="co-section-title"><span>17</span><h2>Credits</h2></div>
+            <p class="co-section-intro">UI kit based on the Obra shadcn/ui kit (CC BY 4.0). Survey, interviews and probe by the group. Probe responses marked are predictions, not collected data.</p>
+        </section>
+    </main>
+
+    <footer class="co-footer">
+        <a href="index.html#projects">← Back to projects</a>
+        <span>Checked Out · UI/UX case study</span>
+    </footer>
+</body>
+</html>
